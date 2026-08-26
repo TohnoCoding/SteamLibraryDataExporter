@@ -25,7 +25,6 @@ namespace SteamLibraryDataExporter
                         $"invalid characters.{Environment.NewLine}A Steam API key is a 32-character long" +
                         $"hexadecimal string.{Environment.NewLine}Please try again.");
                     Console.WriteLine("Enter Steam API key:");
-                    //apiKey = "B23BE5720D991C349B1EA5C02646C320"; // my own API key for testing
                 }
             }
             Console.WriteLine(Environment.NewLine + "Enter Steam ID:");
@@ -39,7 +38,6 @@ namespace SteamLibraryDataExporter
                         $"{Environment.NewLine}A Steam ID is a 17-character long number." +
                         $"{Environment.NewLine}Please try again.");
                     Console.WriteLine("Enter Steam ID:");
-                    //steamId = "76561198072065765"; // friend's Steam64 ID with few games for testing
                 }
             }
             Console.WriteLine(Environment.NewLine + "Attempting to retrieve games...");
