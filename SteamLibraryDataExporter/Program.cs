@@ -136,6 +136,6 @@ namespace SteamLibraryDataExporter
         static bool IsValidSteamIDFormat(string steamId)
         {
             return !string.IsNullOrEmpty(steamId) && steamId.Length == 17 && ulong.TryParse(steamId, out _);
-        })
+        }
     }
 }
