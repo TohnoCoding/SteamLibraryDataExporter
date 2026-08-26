@@ -4,5 +4,5 @@
     <File Path="README.md" />
     <File Path="VERSION" />
   </Folder>
-  <Project Path="SteamDataExporter/SteamLibraryDataExporter.csproj" />
+  <Project Path="SteamLibraryDataExporter/SteamLibraryDataExporter.csproj" />
 </Solution>
