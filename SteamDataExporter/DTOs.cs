@@ -2,7 +2,7 @@
 
 namespace SteamLibraryDataExporter
 {
-    internal class GameInfo
+    internal class GameInfo 
     {
         public uint AppId { get; set; }
         public string Name { get; set; } = string.Empty;

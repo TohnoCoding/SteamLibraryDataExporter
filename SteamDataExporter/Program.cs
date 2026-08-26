@@ -3,7 +3,7 @@ using System.Text.Encodings.Web;
 
 namespace SteamLibraryDataExporter
 {
-    internal class Program
+    internal class Program 
     {
         static readonly HttpClient _client = new();
         static readonly JsonSerializerOptions readopts = new() { PropertyNameCaseInsensitive = true };

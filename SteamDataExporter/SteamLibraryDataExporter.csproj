@@ -5,7 +5,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <StartupObject>SteamDataExporter.Program</StartupObject>
+    <StartupObject>SteamLibraryDataExporter.Program</StartupObject>
     <Title>Steam Library manager</Title>
   </PropertyGroup>
 

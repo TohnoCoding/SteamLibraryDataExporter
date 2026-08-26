@@ -10,4 +10,4 @@ Most recent changes are at the top of the list.
 
 #### Changes:
 
-- Initial release.
+- Initial release. 

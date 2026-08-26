@@ -1,4 +1,4 @@
-# Steam Library Data Exporter
+# Steam Library Data Exporter 
 
 This is a small application that exports your Steam library to a JSON file. It's written in C# and uses the 
 Steam web API to fetch your library data. The exported JSON file can be used for various purposes, such as
