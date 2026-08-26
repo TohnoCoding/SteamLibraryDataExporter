@@ -22,7 +22,7 @@ namespace SteamLibraryDataExporter
                 if (!IsValidAPIKeyFormat(apiKey))
                 {
                     Console.WriteLine($"API key cannot be empty, has an invalid format, or has " +
-                        $"invalid characters.{Environment.NewLine}A Steam API key is a 32-character long" +
+                        $"invalid characters.{Environment.NewLine}A Steam API key is a 32-character long " +
                         $"hexadecimal string.{Environment.NewLine}Please try again.");
                     Console.WriteLine("Enter Steam API key:");
                 }
