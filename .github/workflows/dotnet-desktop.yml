@@ -57,6 +57,7 @@ jobs:
 
     env:
       Solution_Name: SteamLibraryDataExporter.slnx                         # Replace with your solution name, i.e. MyWpfApp.sln.
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
       
     steps:
     - name: Checkout
